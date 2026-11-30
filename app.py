@@ -7,8 +7,9 @@ Run:  python -m flask --app app run --debug --host=0.0.0.0
 """
 from flask import Flask, render_template, request
 
-from dataman.logic import PracticeSession, Problem, curator_report, MemoryBank
 from dataman.store import JsonFileStore
+from dataman.logic import (MemoryBank, PracticeSession, Problem, SetFull,
+                           curator_report)
 
 app = Flask(__name__)
 
